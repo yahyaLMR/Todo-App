@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Todo List</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app" role="application" aria-label="Todo app">
+    <h1>Todo List</h1>
+
+    <form id="todoForm" autocomplete="off">
+      <label class="visually-hidden" for="todoInput">Add a task</label>
+      <input id="todoInput" type="text" placeholder="Add a task and press Enter…" />
+      <button type="submit" aria-label="Add task">Add</button>
+    </form>
+
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="active">Active</button>
+      <button class="filter-btn" data-filter="completed">Completed</button>
+    </div>
+
+    <ul id="todoList" aria-live="polite" aria-relevant="additions removals"></ul>
+
+    <div class="meta">
+      <span id="counter">0/0 remaining</span>
+      <div class="meta-actions">
+        <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+        <button id="clearCompleted" class="clear-btn">Clear Completed</button>
+      </div>
+    </div>
+  </main>
+
+
+
+  <script src="script.js"></script>
+  </body>
+</html>
